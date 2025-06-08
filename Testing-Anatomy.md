@@ -25,5 +25,3 @@ Lets's start with a very simple TEST. We don't even need to define the test, jus
   Perform Script[FMT:WriteOutputBuffers]
 ```
 
-We'll see:  
-Todo
