@@ -1,12 +1,9 @@
----
-sidebar_position: 1
----
 # Custom Functions
 All Custom Functions begine with **FMT.** (period)  
 
 Custom Functions make up the 'testing' components. This allows you to write test scripts using as little or as much of FMTest's functions as you like.  
 
-:::tip These Custom Functions update 3 main Global Variables as well as returning data  
+`These Custom Functions update 3 main Global Variables as well as returning data`
 
 **$$FMT** {'{JSONObject}'}  
 All data and test results are stored here in JSON format allowing for intergration with other platforms   
